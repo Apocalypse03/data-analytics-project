@@ -1,4 +1,13 @@
+# Python
 .venv/
 .env
 __pycache__/
-.Rproj.user/
+
+# R and RStudio
+.Rproj.user
+.RData
+.Rhistory
+.Ruserdata
+
+# Generated output
+mpg_by_cyl.png
